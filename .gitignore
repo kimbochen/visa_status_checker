@@ -1,0 +1,7 @@
+api_key.txt
+config.json
+telegram_config.json
+status_history.json
+logs/
+__pycache__/
+.claude/

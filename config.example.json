@@ -1,0 +1,9 @@
+{
+    "url": "https://ceac.state.gov/ceacstattracker/status.aspx",
+    "visa_type": "NIV",
+    "location": "YOUR_LOCATION",
+    "application_id": "YOUR_APPLICATION_ID",
+    "passport_number": "YOUR_PASSPORT_NUMBER",
+    "surname_5": "YOUR_SURNAME_FIRST_5_CHARS",
+    "start_date": "2026-01-01"
+}

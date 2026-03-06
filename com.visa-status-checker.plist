@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.visa-status-checker</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/PATH/TO/uv</string>
+        <string>run</string>
+        <string>/PATH/TO/auto_status_check/visa_status_bot.py</string>
+        <string>--serve</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>WorkingDirectory</key>
+    <string>/PATH/TO/auto_status_check</string>
+
+    <key>StandardOutPath</key>
+    <string>/PATH/TO/auto_status_check/logs/stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/PATH/TO/auto_status_check/logs/stderr.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>PYTHONUNBUFFERED</key>
+        <string>1</string>
+    </dict>
+</dict>
+</plist>
